@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <defs>
+    <linearGradient id="kelinGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#18B86B" />
+      <stop offset="45%" stop-color="#189AD3" />
+      <stop offset="100%" stop-color="#1D5FD6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Clean white rounded badge background -->
+  <rect x="0" y="0" width="360" height="220" rx="16" fill="#FFFFFF" />
+
+  <!-- Top royal-blue cloud arcs -->
+  <path d="M 78 62 C 110 14, 214 6, 250 48 C 282 40, 314 52, 330 72 C 304 60, 276 54, 244 62 C 258 46, 238 26, 200 24 C 156 22, 118 40, 92 64 Z"
+        fill="#1D5FD6" />
+  <path d="M 196 68 C 228 46, 278 46, 314 68 C 282 58, 242 56, 206 72 Z"
+        fill="#1D5FD6" />
+
+  <!-- Left & bottom sweeping emerald-green cloud arc -->
+  <path d="M 102 74 C 38 82, 14 128, 38 156 C 54 174, 86 176, 134 176 L 284 176 C 288 176, 290 172, 284 170 L 136 170 C 88 170, 60 162, 50 144 C 36 120, 56 92, 98 84 Z"
+        fill="#18B86B" />
+
+  <!-- Stylized italicized Chinese wordmark "科临" -->
+  <text x="206" y="148"
+        text-anchor="middle"
+        font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif"
+        font-size="68"
+        font-weight="900"
+        font-style="italic"
+        letter-spacing="4"
+        fill="url(#kelinGrad)">科临</text>
+
+  <!-- Clean sans-serif subtitle "NEAR" -->
+  <text x="184" y="206"
+        text-anchor="middle"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="28"
+        font-weight="400"
+        letter-spacing="10"
+        fill="#5A6577">NEAR</text>
+</svg>

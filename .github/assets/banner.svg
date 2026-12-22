@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14141A"/>
+      <stop offset="60%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#011F5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="220" rx="16" fill="url(#bg)"/>
+  <rect x="16" y="16" width="968" height="188" rx="12" fill="none" stroke="#6EA8FF" stroke-opacity="0.26" stroke-width="1.5"/>
+  <text x="56" y="92" fill="#F5F5F7" font-family="Georgia, serif" font-size="42" font-weight="700">Tao Fang</text>
+  <rect x="56" y="108" width="44" height="3.5" rx="1.75" fill="#E5484D"/>
+  <text x="56" y="148" fill="#BFD7FF" font-family="Arial, sans-serif" font-size="18.5" font-weight="500">Xiamen University · Institute of Artificial Intelligence</text>
+  <text x="56" y="180" fill="#8C8C9A" font-family="Consolas, monospace" font-size="14">Multi-Agent Systems &amp; MCP  |  Full-Stack &amp; Backend Engineering  |  Applied Deep Learning</text>
+</svg>

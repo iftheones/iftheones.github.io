@@ -1,0 +1,15 @@
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Raw local source documents in root (web-ready copies live under assets/cv/ and images/)
+*.docx
+~$*.docx
+厦门大学-方涛-实习简历.pdf
+方涛头像.jpg

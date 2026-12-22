@@ -1,0 +1,47 @@
+title: "Tao Fang"
+description: "Tao Fang — Personal engineering and research homepage. Multi-Agent Systems, Model Context Protocol (MCP), Full-Stack & Backend Architecture, and Applied Deep Learning."
+
+url: "https://iftheones.github.io"
+baseurl: ""
+
+owner:
+  name: "Tao Fang"
+  avatar: "avatar.jpg"
+  affiliation: "Xiamen University · Institute of Artificial Intelligence"
+  email: "ningyan@jxnu.edu.cn"
+  github: "iftheones"
+
+links:
+  - title: "About Me"
+    url: "/"
+  - title: "Projects"
+    url: "/projects/"
+  - title: "Publications"
+    url: "/publications/"
+
+timezone: Asia/Shanghai
+future: true
+highlighter: rouge
+markdown: kramdown
+
+permalink: /:categories/:title/
+
+kramdown:
+  input: GFM
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  enable_coderay: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - scripts
+  - README.md
+  - LICENSE
+  - "*.docx"
+  - "厦门大学-方涛-实习简历.pdf"
+  - "方涛头像.jpg"
